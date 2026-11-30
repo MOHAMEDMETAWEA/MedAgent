@@ -1,6 +1,6 @@
 # MedAgent 🩺
 
-> Bilingual (Arabic + English) clinical triage assistant — **KB-grounded**, **safety-gated**, and **production-ready**.
+> Bilingual (Arabic + English) clinical triage assistant — **KB-grounded**, **safety-gated**, and an **MVP** (clinical reviewer sign-off and a real-clinic pilot are not done yet).
 
 [![Status](https://img.shields.io/badge/status-MVP%20ready-success)]()
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
